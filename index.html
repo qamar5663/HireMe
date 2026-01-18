@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HireMe — Resume</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+  <!-- CSS-only theme toggle -->
+  <input type="checkbox" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode"/>
+
+  <div class="page">
+    <!-- Sticky Navbar -->
+    <header class="topbar">
+      <div class="container navwrap">
+        <a class="brand" href="#home">
+          <span class="brand-dot"></span>
+          HireMe
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <label class="toggle" for="themeToggle" title="Light / Dark">
+          <span class="toggle-track">
+            <span class="toggle-thumb"></span>
+          </span>
+          <span class="toggle-text">Theme</span>
+        </label>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <p class="pill">Available for Work • Remote / On-site</p>
+          <h1>
+            Hi, I’m <span class="accent">Qamar Iqbal</span><br/>
+            Frontend Developer
+          </h1>
+          <p class="lead">
+            I build clean, responsive web interfaces with modern UI and smooth user experiences.
+            Let’s turn ideas into polished products.
+          </p>
+
+          <div class="cta">
+            <a class="btn primary" href="#contact">Hire Me</a>
+            <a class="btn ghost" href="#portfolio">View Portfolio</a>
+          </div>
+
+          <div class="meta">
+            <div class="meta-card">
+              <div class="meta-num">2+</div>
+              <div class="meta-text">Years Experience</div>
+            </div>
+            <div class="meta-card">
+              <div class="meta-num">20+</div>
+              <div class="meta-text">Projects</div>
+            </div>
+            <div class="meta-card">
+              <div class="meta-num">100%</div>
+              <div class="meta-text">Client Satisfaction</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="profile-card">
+            <div class="avatar">
+              <!-- Replace with your image -->
+              <img src="./Image/Profile.jpg" alt="Profile photo"/>
+            </div>
+
+            <div class="profile-info">
+              <h2>Qamar Iqbal</h2>
+              <p>Frontend • UI • Responsive Design</p>
+
+              <div class="profile-tags">
+                <span>HTML</span><span>CSS</span><span>UI</span><span>Git</span>
+              </div>
+
+              <a class="btn small" href="#contact">Contact</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>About</h2>
+          <p>Short intro + what you do + what you’re looking for.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card">
+            <h3>Summary</h3>
+            <p>
+              I’m a frontend developer focused on building responsive interfaces using semantic HTML and modern CSS.
+              I care about spacing, typography, and accessibility.
+            </p>
+            <ul class="list">
+              <li>✅ Clean & modern UI</li>
+              <li>✅ Mobile-first responsive layout</li>
+              <li>✅ Smooth interactions & transitions</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Details</h3>
+            <div class="info">
+              <div><span>Location:</span> Lahore (Pakistan) </div>
+              <div><span>Email:</span> iqamar@118email.com</div>
+              <div><span>Phone:</span> +92 3186412133</div>
+              <div><span>Freelance:</span> Available</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Experience</h2>
+          <p>Timeline-based experience section.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <div class="t-content card">
+              <div class="t-top">
+                <h3>Frontend Developer</h3>
+                <span class="t-date">2024 — Present</span>
+              </div>
+              <p>
+                Built responsive pages, improved UI consistency, and optimized CSS for performance.
+              </p>
+              <div class="chips">
+                <span>HTML</span><span>CSS</span><span>UI</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <div class="t-content card">
+              <div class="t-top">
+                <h3>Intern — Web Designer</h3>
+                <span class="t-date">2023 — 2024</span>
+              </div>
+              <p>
+                Designed clean layouts, created components, and maintained consistent typography and spacing.
+              </p>
+              <div class="chips">
+                <span>Layout</span><span>Responsive</span><span>Git</span>
+              </div>
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <div class="t-content card">
+              <div class="t-top">
+                <h3>React Developer</h3>
+                <span class="t-date">2020 — 2025</span>
+              </div>
+              <p>
+                I’m a React Developer who creates modern, responsive interfaces with attention to performance, accessibility, and design consistency.
+              </p>
+              <div class="chips">
+                <span>Landing Pages</span><span>CV Sites</span><span>UI</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <div class="t-content card">
+              <div class="t-top">
+                <h3>Freelance Projects</h3>
+                <span class="t-date">2022 — 2023</span>
+              </div>
+              <p>
+                Delivered landing pages and portfolio sites with modern styling and smooth interactions.
+              </p>
+              <div class="chips">
+                <span>Landing Pages</span><span>CV Sites</span><span>UI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Skills</h2>
+          <p>Hover icons + animated progress bars.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card">
+            <h3>Core Skills</h3>
+
+            <div class="skill-row">
+              <div class="skill-left">
+                <span class="skill-icon" aria-hidden="true">⌘</span>
+                <div>
+                  <div class="skill-name">HTML</div>
+                  <div class="skill-sub">Semantic & accessible</div>
+                </div>
+              </div>
+              <div class="bar">
+                <div class="fill" style="--w: 92%"></div>
+              </div>
+              <div class="pct">92%</div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-left">
+                <span class="skill-icon" aria-hidden="true">✦</span>
+                <div>
+                  <div class="skill-name">CSS</div>
+                  <div class="skill-sub">Layouts, animations</div>
+                </div>
+              </div>
+              <div class="bar">
+                <div class="fill" style="--w: 88%"></div>
+              </div>
+              <div class="pct">88%</div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-left">
+                <span class="skill-icon" aria-hidden="true">⚡</span>
+                <div>
+                  <div class="skill-name">JavaScript</div>
+                  <div class="skill-sub">Basics & DOM</div>
+                </div>
+              </div>
+              <div class="bar">
+                <div class="fill" style="--w: 75%"></div>
+              </div>
+              <div class="pct">75%</div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-left">
+                <span class="skill-icon" aria-hidden="true">☰</span>
+                <div>
+                  <div class="skill-name">Responsive UI</div>
+                  <div class="skill-sub">Mobile-first design</div>
+                </div>
+              </div>
+              <div class="bar">
+                <div class="fill" style="--w: 90%"></div>
+              </div>
+              <div class="pct">90%</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Tools</h3>
+            <div class="tools">
+              <div class="tool">
+                <div class="tool-ic">G</div>
+                <div>
+                  <div class="tool-name">Git</div>
+                  <div class="tool-sub">Version control</div>
+                </div>
+              </div>
+              <div class="tool">
+                <div class="tool-ic">F</div>
+                <div>
+                  <div class="tool-name">Figma</div>
+                  <div class="tool-sub">UI mockups</div>
+                </div>
+              </div>
+              <div class="tool">
+                <div class="tool-ic">V</div>
+                <div>
+                  <div class="tool-name">VS Code</div>
+                  <div class="tool-sub">Daily editor</div>
+                </div>
+              </div>
+              <div class="tool">
+                <div class="tool-ic">W</div>
+                <div>
+                  <div class="tool-name">Web Basics</div>
+                  <div class="tool-sub">Clean HTML/CSS</div>
+                </div>
+              </div>
+            </div>
+
+            <p class="note">
+              Hover on icons ✨ — subtle lift + glow effect.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio (CSS-only filters) -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Portfolio</h2>
+          <p>Filterable categories using CSS only (no JS).</p>
+        </div>
+
+        <!-- filter radios -->
+        <input class="pf-radio" type="radio" name="pf" id="pf-all" checked>
+        <input class="pf-radio" type="radio" name="pf" id="pf-web">
+        <input class="pf-radio" type="radio" name="pf" id="pf-ui">
+        <input class="pf-radio" type="radio" name="pf" id="pf-brand">
+
+        <div class="pf-filters card">
+          <label for="pf-all" class="pf-chip">All</label>
+          <label for="pf-web" class="pf-chip">Web</label>
+          <label for="pf-ui" class="pf-chip">UI</label>
+          <label for="pf-brand" class="pf-chip">Brand</label>
+        </div>
+
+        <div class="pf-grid">
+          <article class="pf-card web">
+            <div class="pf-thumb"></div>
+            <h3>Landing Page</h3>
+            <p>Modern responsive landing layout.</p>
+            <span class="pf-tag">Web</span>
+          </article>
+
+          <article class="pf-card ui">
+            <div class="pf-thumb"></div>
+            <h3>Dashboard UI</h3>
+            <p>Clean cards + muted colors.</p>
+            <span class="pf-tag">UI</span>
+          </article>
+
+          <article class="pf-card brand">
+            <div class="pf-thumb"></div>
+            <h3>Brand Kit</h3>
+            <p>Typography + color system.</p>
+            <span class="pf-tag">Brand</span>
+          </article>
+
+          <article class="pf-card web">
+            <div class="pf-thumb"></div>
+            <h3>Portfolio Site</h3>
+            <p>Sticky nav + sections.</p>
+            <span class="pf-tag">Web</span>
+          </article>
+
+          <article class="pf-card ui">
+            <div class="pf-thumb"></div>
+            <h3>Mobile UI</h3>
+            <p>Responsive and polished.</p>
+            <span class="pf-tag">UI</span>
+          </article>
+
+          <article class="pf-card brand">
+            <div class="pf-thumb"></div>
+            <h3>Poster Design</h3>
+            <p>Clean, soft shadows.</p>
+            <span class="pf-tag">Brand</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <p>Simple contact section (HTML-only).</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card">
+            <h3>Let’s work together</h3>
+            <p>
+              Email me your project details and timeline. I’ll reply as soon as possible.
+            </p>
+            <div class="contact-info">
+              <div><span>Email:</span> <a href="https://mail.google.com/mail/u/0/#inbox">✉ Email</a></div>
+              <div><span>Phone:</span> <a href="tel:+923046412133" class="btn-primary">📞 Call Me</a></div>
+              <div><span>WhatsApp:</span> <a href="https://wa.me/923186412133" target="_blank"> 💬 WhatsApp</a></div>
+              <div><span>LinkedIn:</span> <a href="https://www.linkedin.com/in/qamar-iqbal-196432336/">LinkedIn Profile</a></div>
+              <div><span>GitHub:</span> <a href="https://github.com/qamar5663">GitHub Profile</a></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Quick Message</h3>
+            <form class="contact-form">
+              <input type="text" placeholder="Your Name" required>
+              <input type="email" placeholder="Email" required>
+              <textarea rows="4" placeholder="Message" required></textarea>
+              <button class="btn primary" type="button">Send (Demo)</button>
+              <p class="note">Form is demo (HTML/CSS only).</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container foot">
+        <p>© <span>HireMe</span> — Built with HTML & CSS</p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
